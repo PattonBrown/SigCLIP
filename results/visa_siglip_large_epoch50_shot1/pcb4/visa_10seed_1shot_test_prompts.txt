@@ -1,0 +1,12 @@
+candle/Data/Images/Normal/0207.JPG
+capsules/Data/Images/Normal/599.JPG
+cashew/Data/Images/Normal/058.JPG
+chewinggum/Data/Images/Normal/249.JPG
+fryum/Data/Images/Normal/072.JPG
+macaroni1/Data/Images/Normal/0284.JPG
+macaroni2/Data/Images/Normal/0186.JPG
+pcb1/Data/Images/Normal/0063.JPG
+pcb2/Data/Images/Normal/0960.JPG
+pcb3/Data/Images/Normal/0039.JPG
+pcb4/Data/Images/Normal/0105.JPG
+pipe_fryum/Data/Images/Normal/382.JPG

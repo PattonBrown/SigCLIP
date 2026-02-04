@@ -1,0 +1,8 @@
+MODEL_ID=google/siglip-large-patch16-384
+CKPT=./sigclip_checkpoints/ddp_mvtec_google_siglip_large_patch16_384_ctx12_vr4_pq128_shot4_2/epoch_50.pth
+shot=1
+class_name=pcb4
+batch=4
+workers=4
+eval_metrics=I-AUROC I-AP I-F1max
+start_time=2026-02-04 16:42:47

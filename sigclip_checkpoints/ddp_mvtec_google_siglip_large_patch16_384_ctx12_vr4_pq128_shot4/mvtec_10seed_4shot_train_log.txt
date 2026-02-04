@@ -1,0 +1,59 @@
+26-02-04 09:47:11.918 - INFO: 
+
+26-02-04 09:47:11.919 - INFO: Namespace(train_data_path='/home/sixiang/anjieli/mvtec', save_path='./sigclip_checkpoints/ddp_mvtec_google_siglip_large_patch16_384_ctx12_vr4_pq128_shot4', dataset='mvtec', pretrained_model='google/siglip-large-patch16-384', n_ctx=12, features_list=None, dpam_layer=0, epoch=50, learning_rate=0.0001, batch_size=1, image_size=None, print_freq=1, save_freq=1, seed=10, k_shots=4, num_workers=4, visual_learner=True, textual_learner=True, pq_learner=True, vl_reduction=4, pq_mid_dim=128, pq_context=True)
+26-02-04 09:47:11.919 - INFO: DDP=True, world_size=8, local_rank=0, device=cuda:0
+26-02-04 09:47:18.153 - INFO: Image size: 384
+26-02-04 09:47:18.154 - INFO: Features list: [6, 12, 18, 24]
+26-02-04 09:47:18.154 - INFO: DPAM layer: 0
+26-02-04 09:47:18.154 - INFO: Patch size: 16
+26-02-04 09:47:18.154 - INFO: Input dim: 768
+26-02-04 09:48:05.019 - INFO: epoch [1/50], global_loss:3.8337, local_loss:7.0587
+26-02-04 09:48:43.745 - INFO: epoch [2/50], global_loss:3.3653, local_loss:4.6616
+26-02-04 09:49:22.371 - INFO: epoch [3/50], global_loss:3.2615, local_loss:3.7081
+26-02-04 09:50:01.507 - INFO: epoch [4/50], global_loss:3.2996, local_loss:3.1998
+26-02-04 09:50:40.255 - INFO: epoch [5/50], global_loss:3.4562, local_loss:3.2489
+26-02-04 09:51:19.017 - INFO: epoch [6/50], global_loss:3.3188, local_loss:3.1130
+26-02-04 09:51:57.442 - INFO: epoch [7/50], global_loss:3.3838, local_loss:3.0490
+26-02-04 09:52:36.457 - INFO: epoch [8/50], global_loss:3.0247, local_loss:3.0527
+26-02-04 09:53:15.231 - INFO: epoch [9/50], global_loss:3.2820, local_loss:3.1107
+26-02-04 09:53:54.255 - INFO: epoch [10/50], global_loss:3.3858, local_loss:2.9753
+26-02-04 09:54:33.465 - INFO: epoch [11/50], global_loss:3.1288, local_loss:2.9318
+26-02-04 09:55:12.529 - INFO: epoch [12/50], global_loss:3.3850, local_loss:2.9727
+26-02-04 09:55:51.469 - INFO: epoch [13/50], global_loss:3.2139, local_loss:2.9465
+26-02-04 09:56:30.538 - INFO: epoch [14/50], global_loss:3.1791, local_loss:2.9788
+26-02-04 09:57:09.255 - INFO: epoch [15/50], global_loss:3.2714, local_loss:2.9419
+26-02-04 09:57:48.323 - INFO: epoch [16/50], global_loss:3.2979, local_loss:2.9180
+26-02-04 09:58:27.527 - INFO: epoch [17/50], global_loss:3.1825, local_loss:2.8484
+26-02-04 09:59:07.567 - INFO: epoch [18/50], global_loss:3.2975, local_loss:2.8384
+26-02-04 09:59:46.647 - INFO: epoch [19/50], global_loss:3.1573, local_loss:2.8105
+26-02-04 10:00:26.084 - INFO: epoch [20/50], global_loss:3.2146, local_loss:2.7989
+26-02-04 10:01:05.373 - INFO: epoch [21/50], global_loss:3.1730, local_loss:2.8109
+26-02-04 10:01:44.113 - INFO: epoch [22/50], global_loss:3.2812, local_loss:2.7949
+26-02-04 10:02:23.126 - INFO: epoch [23/50], global_loss:3.0748, local_loss:2.7941
+26-02-04 10:03:01.769 - INFO: epoch [24/50], global_loss:3.1426, local_loss:2.7664
+26-02-04 10:03:40.687 - INFO: epoch [25/50], global_loss:3.1803, local_loss:2.7439
+26-02-04 10:04:19.700 - INFO: epoch [26/50], global_loss:3.2064, local_loss:2.7431
+26-02-04 10:04:58.785 - INFO: epoch [27/50], global_loss:3.1527, local_loss:2.7588
+26-02-04 10:05:37.608 - INFO: epoch [28/50], global_loss:3.4408, local_loss:2.7202
+26-02-04 10:06:35.869 - INFO: epoch [29/50], global_loss:3.2610, local_loss:2.7726
+26-02-04 10:07:43.429 - INFO: epoch [30/50], global_loss:3.0950, local_loss:2.7591
+26-02-04 10:08:41.857 - INFO: epoch [31/50], global_loss:3.2254, local_loss:2.6955
+26-02-04 10:09:20.158 - INFO: epoch [32/50], global_loss:3.2844, local_loss:2.6962
+26-02-04 10:09:58.512 - INFO: epoch [33/50], global_loss:3.3206, local_loss:2.7159
+26-02-04 10:10:36.926 - INFO: epoch [34/50], global_loss:3.1594, local_loss:2.6962
+26-02-04 10:11:15.373 - INFO: epoch [35/50], global_loss:3.1330, local_loss:2.7151
+26-02-04 10:11:53.836 - INFO: epoch [36/50], global_loss:3.1406, local_loss:2.6694
+26-02-04 10:12:32.226 - INFO: epoch [37/50], global_loss:3.1669, local_loss:2.7220
+26-02-04 10:13:10.317 - INFO: epoch [38/50], global_loss:3.3111, local_loss:2.6596
+26-02-04 10:13:48.640 - INFO: epoch [39/50], global_loss:3.1024, local_loss:2.7000
+26-02-04 10:14:26.732 - INFO: epoch [40/50], global_loss:3.3487, local_loss:2.7366
+26-02-04 10:15:04.942 - INFO: epoch [41/50], global_loss:2.9316, local_loss:2.7057
+26-02-04 10:15:43.379 - INFO: epoch [42/50], global_loss:3.2788, local_loss:2.6558
+26-02-04 10:16:21.754 - INFO: epoch [43/50], global_loss:3.0596, local_loss:2.6708
+26-02-04 10:17:00.136 - INFO: epoch [44/50], global_loss:2.8329, local_loss:2.7054
+26-02-04 10:17:38.355 - INFO: epoch [45/50], global_loss:3.1425, local_loss:2.6971
+26-02-04 10:18:16.496 - INFO: epoch [46/50], global_loss:3.2096, local_loss:2.6691
+26-02-04 10:18:54.624 - INFO: epoch [47/50], global_loss:2.9859, local_loss:2.6683
+26-02-04 10:19:32.897 - INFO: epoch [48/50], global_loss:2.8394, local_loss:2.6410
+26-02-04 10:20:11.264 - INFO: epoch [49/50], global_loss:2.9532, local_loss:2.6676
+26-02-04 10:20:49.883 - INFO: epoch [50/50], global_loss:2.7422, local_loss:2.6845

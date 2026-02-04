@@ -1,0 +1,8 @@
+MODEL_ID=google/siglip-large-patch16-384
+CKPT=./sigclip_checkpoints/ddp_mvtec_siglip_large/epoch_50.pth
+shot=3
+class_name=cashew
+batch=4
+workers=4
+eval_metrics=I-AUROC I-AP I-F1max
+start_time=2026-02-04 15:20:24

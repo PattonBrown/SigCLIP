@@ -1,0 +1,195 @@
+26-02-03 21:44:32.644 - INFO: 
+
+26-02-03 21:44:32.644 - INFO: Namespace(train_data_path='/home/sixiang/anjieli/mvtec', save_path='./sigclip_checkpoints/ddp_mvtec_siglip_large', dataset='mvtec', pretrained_model='google/siglip-large-patch16-384', n_ctx=12, features_list=None, dpam_layer=0, epoch=50, learning_rate=0.0001, batch_size=2, image_size=None, print_freq=1, save_freq=1, seed=10, k_shots=4, num_workers=4, visual_learner=True, textual_learner=True, pq_learner=True, vl_reduction=4, pq_mid_dim=128, pq_context=True)
+26-02-03 21:44:32.689 - INFO: 
+
+26-02-03 21:44:32.690 - INFO: Namespace(train_data_path='/home/sixiang/anjieli/mvtec', save_path='./sigclip_checkpoints/ddp_mvtec_siglip_large', dataset='mvtec', pretrained_model='google/siglip-large-patch16-384', n_ctx=12, features_list=None, dpam_layer=0, epoch=50, learning_rate=0.0001, batch_size=2, image_size=None, print_freq=1, save_freq=1, seed=10, k_shots=4, num_workers=4, visual_learner=True, textual_learner=True, pq_learner=True, vl_reduction=4, pq_mid_dim=128, pq_context=True)
+26-02-03 21:44:32.691 - INFO: 
+
+26-02-03 21:44:32.691 - INFO: 
+
+26-02-03 21:44:32.691 - INFO: Namespace(train_data_path='/home/sixiang/anjieli/mvtec', save_path='./sigclip_checkpoints/ddp_mvtec_siglip_large', dataset='mvtec', pretrained_model='google/siglip-large-patch16-384', n_ctx=12, features_list=None, dpam_layer=0, epoch=50, learning_rate=0.0001, batch_size=2, image_size=None, print_freq=1, save_freq=1, seed=10, k_shots=4, num_workers=4, visual_learner=True, textual_learner=True, pq_learner=True, vl_reduction=4, pq_mid_dim=128, pq_context=True)
+26-02-03 21:44:32.691 - INFO: Namespace(train_data_path='/home/sixiang/anjieli/mvtec', save_path='./sigclip_checkpoints/ddp_mvtec_siglip_large', dataset='mvtec', pretrained_model='google/siglip-large-patch16-384', n_ctx=12, features_list=None, dpam_layer=0, epoch=50, learning_rate=0.0001, batch_size=2, image_size=None, print_freq=1, save_freq=1, seed=10, k_shots=4, num_workers=4, visual_learner=True, textual_learner=True, pq_learner=True, vl_reduction=4, pq_mid_dim=128, pq_context=True)
+26-02-03 21:44:32.692 - INFO: 
+
+26-02-03 21:44:32.692 - INFO: Namespace(train_data_path='/home/sixiang/anjieli/mvtec', save_path='./sigclip_checkpoints/ddp_mvtec_siglip_large', dataset='mvtec', pretrained_model='google/siglip-large-patch16-384', n_ctx=12, features_list=None, dpam_layer=0, epoch=50, learning_rate=0.0001, batch_size=2, image_size=None, print_freq=1, save_freq=1, seed=10, k_shots=4, num_workers=4, visual_learner=True, textual_learner=True, pq_learner=True, vl_reduction=4, pq_mid_dim=128, pq_context=True)
+26-02-03 21:44:32.694 - INFO: 
+
+26-02-03 21:44:32.694 - INFO: Namespace(train_data_path='/home/sixiang/anjieli/mvtec', save_path='./sigclip_checkpoints/ddp_mvtec_siglip_large', dataset='mvtec', pretrained_model='google/siglip-large-patch16-384', n_ctx=12, features_list=None, dpam_layer=0, epoch=50, learning_rate=0.0001, batch_size=2, image_size=None, print_freq=1, save_freq=1, seed=10, k_shots=4, num_workers=4, visual_learner=True, textual_learner=True, pq_learner=True, vl_reduction=4, pq_mid_dim=128, pq_context=True)
+26-02-03 21:44:32.695 - INFO: 
+
+26-02-03 21:44:32.695 - INFO: Namespace(train_data_path='/home/sixiang/anjieli/mvtec', save_path='./sigclip_checkpoints/ddp_mvtec_siglip_large', dataset='mvtec', pretrained_model='google/siglip-large-patch16-384', n_ctx=12, features_list=None, dpam_layer=0, epoch=50, learning_rate=0.0001, batch_size=2, image_size=None, print_freq=1, save_freq=1, seed=10, k_shots=4, num_workers=4, visual_learner=True, textual_learner=True, pq_learner=True, vl_reduction=4, pq_mid_dim=128, pq_context=True)
+26-02-03 21:44:32.717 - INFO: 
+
+26-02-03 21:44:32.717 - INFO: Namespace(train_data_path='/home/sixiang/anjieli/mvtec', save_path='./sigclip_checkpoints/ddp_mvtec_siglip_large', dataset='mvtec', pretrained_model='google/siglip-large-patch16-384', n_ctx=12, features_list=None, dpam_layer=0, epoch=50, learning_rate=0.0001, batch_size=2, image_size=None, print_freq=1, save_freq=1, seed=10, k_shots=4, num_workers=4, visual_learner=True, textual_learner=True, pq_learner=True, vl_reduction=4, pq_mid_dim=128, pq_context=True)
+26-02-03 21:44:36.749 - INFO: Image size: 384
+26-02-03 21:44:36.750 - INFO: Features list: [6, 12, 18, 24]
+26-02-03 21:44:36.750 - INFO: DPAM layer: 0
+26-02-03 21:44:36.750 - INFO: Patch size: 16
+26-02-03 21:44:36.750 - INFO: Input dim: 768
+26-02-03 21:44:38.022 - INFO: Image size: 384
+26-02-03 21:44:38.022 - INFO: Features list: [6, 12, 18, 24]
+26-02-03 21:44:38.022 - INFO: DPAM layer: 0
+26-02-03 21:44:38.022 - INFO: Patch size: 16
+26-02-03 21:44:38.022 - INFO: Input dim: 768
+26-02-03 21:44:38.557 - INFO: Image size: 384
+26-02-03 21:44:38.557 - INFO: Features list: [6, 12, 18, 24]
+26-02-03 21:44:38.557 - INFO: DPAM layer: 0
+26-02-03 21:44:38.557 - INFO: Patch size: 16
+26-02-03 21:44:38.557 - INFO: Input dim: 768
+26-02-03 21:44:38.847 - INFO: Image size: 384
+26-02-03 21:44:38.848 - INFO: Features list: [6, 12, 18, 24]
+26-02-03 21:44:38.848 - INFO: DPAM layer: 0
+26-02-03 21:44:38.848 - INFO: Patch size: 16
+26-02-03 21:44:38.848 - INFO: Input dim: 768
+26-02-03 21:44:38.860 - INFO: Image size: 384
+26-02-03 21:44:38.861 - INFO: Features list: [6, 12, 18, 24]
+26-02-03 21:44:38.861 - INFO: DPAM layer: 0
+26-02-03 21:44:38.861 - INFO: Patch size: 16
+26-02-03 21:44:38.861 - INFO: Input dim: 768
+26-02-03 21:44:38.918 - INFO: Image size: 384
+26-02-03 21:44:38.919 - INFO: Features list: [6, 12, 18, 24]
+26-02-03 21:44:38.919 - INFO: DPAM layer: 0
+26-02-03 21:44:38.919 - INFO: Patch size: 16
+26-02-03 21:44:38.919 - INFO: Input dim: 768
+26-02-03 21:44:38.951 - INFO: Image size: 384
+26-02-03 21:44:38.952 - INFO: Features list: [6, 12, 18, 24]
+26-02-03 21:44:38.952 - INFO: DPAM layer: 0
+26-02-03 21:44:38.952 - INFO: Patch size: 16
+26-02-03 21:44:38.952 - INFO: Input dim: 768
+26-02-03 21:44:39.003 - INFO: Image size: 384
+26-02-03 21:44:39.003 - INFO: Features list: [6, 12, 18, 24]
+26-02-03 21:44:39.003 - INFO: DPAM layer: 0
+26-02-03 21:44:39.003 - INFO: Patch size: 16
+26-02-03 21:44:39.003 - INFO: Input dim: 768
+26-02-03 21:51:24.037 - INFO: 
+
+26-02-03 21:51:24.037 - INFO: Namespace(train_data_path='/home/sixiang/anjieli/mvtec', save_path='./sigclip_checkpoints/ddp_mvtec_siglip_large', dataset='mvtec', pretrained_model='google/siglip-large-patch16-384', n_ctx=12, features_list=None, dpam_layer=0, epoch=50, learning_rate=0.0001, batch_size=2, image_size=None, print_freq=1, save_freq=1, seed=10, k_shots=4, num_workers=4, visual_learner=True, textual_learner=True, pq_learner=True, vl_reduction=4, pq_mid_dim=128, pq_context=True)
+26-02-03 21:51:24.041 - INFO: 
+
+26-02-03 21:51:24.041 - INFO: Namespace(train_data_path='/home/sixiang/anjieli/mvtec', save_path='./sigclip_checkpoints/ddp_mvtec_siglip_large', dataset='mvtec', pretrained_model='google/siglip-large-patch16-384', n_ctx=12, features_list=None, dpam_layer=0, epoch=50, learning_rate=0.0001, batch_size=2, image_size=None, print_freq=1, save_freq=1, seed=10, k_shots=4, num_workers=4, visual_learner=True, textual_learner=True, pq_learner=True, vl_reduction=4, pq_mid_dim=128, pq_context=True)
+26-02-03 21:51:24.042 - INFO: 
+
+26-02-03 21:51:24.042 - INFO: Namespace(train_data_path='/home/sixiang/anjieli/mvtec', save_path='./sigclip_checkpoints/ddp_mvtec_siglip_large', dataset='mvtec', pretrained_model='google/siglip-large-patch16-384', n_ctx=12, features_list=None, dpam_layer=0, epoch=50, learning_rate=0.0001, batch_size=2, image_size=None, print_freq=1, save_freq=1, seed=10, k_shots=4, num_workers=4, visual_learner=True, textual_learner=True, pq_learner=True, vl_reduction=4, pq_mid_dim=128, pq_context=True)
+26-02-03 21:51:24.045 - INFO: 
+
+26-02-03 21:51:24.045 - INFO: Namespace(train_data_path='/home/sixiang/anjieli/mvtec', save_path='./sigclip_checkpoints/ddp_mvtec_siglip_large', dataset='mvtec', pretrained_model='google/siglip-large-patch16-384', n_ctx=12, features_list=None, dpam_layer=0, epoch=50, learning_rate=0.0001, batch_size=2, image_size=None, print_freq=1, save_freq=1, seed=10, k_shots=4, num_workers=4, visual_learner=True, textual_learner=True, pq_learner=True, vl_reduction=4, pq_mid_dim=128, pq_context=True)
+26-02-03 21:51:24.048 - INFO: 
+
+26-02-03 21:51:24.048 - INFO: Namespace(train_data_path='/home/sixiang/anjieli/mvtec', save_path='./sigclip_checkpoints/ddp_mvtec_siglip_large', dataset='mvtec', pretrained_model='google/siglip-large-patch16-384', n_ctx=12, features_list=None, dpam_layer=0, epoch=50, learning_rate=0.0001, batch_size=2, image_size=None, print_freq=1, save_freq=1, seed=10, k_shots=4, num_workers=4, visual_learner=True, textual_learner=True, pq_learner=True, vl_reduction=4, pq_mid_dim=128, pq_context=True)
+26-02-03 21:51:24.050 - INFO: 
+
+26-02-03 21:51:24.050 - INFO: Namespace(train_data_path='/home/sixiang/anjieli/mvtec', save_path='./sigclip_checkpoints/ddp_mvtec_siglip_large', dataset='mvtec', pretrained_model='google/siglip-large-patch16-384', n_ctx=12, features_list=None, dpam_layer=0, epoch=50, learning_rate=0.0001, batch_size=2, image_size=None, print_freq=1, save_freq=1, seed=10, k_shots=4, num_workers=4, visual_learner=True, textual_learner=True, pq_learner=True, vl_reduction=4, pq_mid_dim=128, pq_context=True)
+26-02-03 21:51:24.065 - INFO: 
+
+26-02-03 21:51:24.065 - INFO: Namespace(train_data_path='/home/sixiang/anjieli/mvtec', save_path='./sigclip_checkpoints/ddp_mvtec_siglip_large', dataset='mvtec', pretrained_model='google/siglip-large-patch16-384', n_ctx=12, features_list=None, dpam_layer=0, epoch=50, learning_rate=0.0001, batch_size=2, image_size=None, print_freq=1, save_freq=1, seed=10, k_shots=4, num_workers=4, visual_learner=True, textual_learner=True, pq_learner=True, vl_reduction=4, pq_mid_dim=128, pq_context=True)
+26-02-03 21:51:24.235 - INFO: 
+
+26-02-03 21:51:24.235 - INFO: Namespace(train_data_path='/home/sixiang/anjieli/mvtec', save_path='./sigclip_checkpoints/ddp_mvtec_siglip_large', dataset='mvtec', pretrained_model='google/siglip-large-patch16-384', n_ctx=12, features_list=None, dpam_layer=0, epoch=50, learning_rate=0.0001, batch_size=2, image_size=None, print_freq=1, save_freq=1, seed=10, k_shots=4, num_workers=4, visual_learner=True, textual_learner=True, pq_learner=True, vl_reduction=4, pq_mid_dim=128, pq_context=True)
+26-02-03 21:51:29.259 - INFO: Image size: 384
+26-02-03 21:51:29.260 - INFO: Features list: [6, 12, 18, 24]
+26-02-03 21:51:29.260 - INFO: DPAM layer: 0
+26-02-03 21:51:29.260 - INFO: Patch size: 16
+26-02-03 21:51:29.260 - INFO: Input dim: 768
+26-02-03 21:51:29.965 - INFO: Image size: 384
+26-02-03 21:51:29.966 - INFO: Features list: [6, 12, 18, 24]
+26-02-03 21:51:29.966 - INFO: DPAM layer: 0
+26-02-03 21:51:29.966 - INFO: Patch size: 16
+26-02-03 21:51:29.966 - INFO: Input dim: 768
+26-02-03 21:51:30.256 - INFO: Image size: 384
+26-02-03 21:51:30.257 - INFO: Features list: [6, 12, 18, 24]
+26-02-03 21:51:30.257 - INFO: DPAM layer: 0
+26-02-03 21:51:30.257 - INFO: Patch size: 16
+26-02-03 21:51:30.257 - INFO: Input dim: 768
+26-02-03 21:51:30.298 - INFO: Image size: 384
+26-02-03 21:51:30.298 - INFO: Features list: [6, 12, 18, 24]
+26-02-03 21:51:30.299 - INFO: DPAM layer: 0
+26-02-03 21:51:30.299 - INFO: Patch size: 16
+26-02-03 21:51:30.299 - INFO: Input dim: 768
+26-02-03 21:51:30.376 - INFO: Image size: 384
+26-02-03 21:51:30.377 - INFO: Features list: [6, 12, 18, 24]
+26-02-03 21:51:30.377 - INFO: DPAM layer: 0
+26-02-03 21:51:30.377 - INFO: Patch size: 16
+26-02-03 21:51:30.377 - INFO: Input dim: 768
+26-02-03 21:51:30.503 - INFO: Image size: 384
+26-02-03 21:51:30.504 - INFO: Features list: [6, 12, 18, 24]
+26-02-03 21:51:30.504 - INFO: DPAM layer: 0
+26-02-03 21:51:30.504 - INFO: Patch size: 16
+26-02-03 21:51:30.504 - INFO: Input dim: 768
+26-02-03 21:51:30.540 - INFO: Image size: 384
+26-02-03 21:51:30.541 - INFO: Features list: [6, 12, 18, 24]
+26-02-03 21:51:30.541 - INFO: DPAM layer: 0
+26-02-03 21:51:30.541 - INFO: Patch size: 16
+26-02-03 21:51:30.541 - INFO: Input dim: 768
+26-02-03 21:51:30.597 - INFO: Image size: 384
+26-02-03 21:51:30.597 - INFO: Features list: [6, 12, 18, 24]
+26-02-03 21:51:30.597 - INFO: DPAM layer: 0
+26-02-03 21:51:30.597 - INFO: Patch size: 16
+26-02-03 21:51:30.597 - INFO: Input dim: 768
+26-02-03 21:55:22.219 - INFO: 
+
+26-02-03 21:55:22.220 - INFO: Namespace(train_data_path='/home/sixiang/anjieli/mvtec', save_path='./sigclip_checkpoints/ddp_mvtec_siglip_large', dataset='mvtec', pretrained_model='google/siglip-large-patch16-384', n_ctx=12, features_list=None, dpam_layer=0, epoch=50, learning_rate=0.0001, batch_size=2, image_size=None, print_freq=1, save_freq=1, seed=10, k_shots=4, num_workers=4, visual_learner=True, textual_learner=True, pq_learner=True, vl_reduction=4, pq_mid_dim=128, pq_context=True)
+26-02-03 21:55:26.008 - INFO: Image size: 384
+26-02-03 21:55:26.008 - INFO: Features list: [6, 12, 18, 24]
+26-02-03 21:55:26.008 - INFO: DPAM layer: 0
+26-02-03 21:55:26.008 - INFO: Patch size: 16
+26-02-03 21:55:26.008 - INFO: Input dim: 768
+26-02-03 21:58:20.045 - INFO: 
+
+26-02-03 21:58:20.045 - INFO: Namespace(train_data_path='/home/sixiang/anjieli/mvtec', save_path='./sigclip_checkpoints/ddp_mvtec_siglip_large', dataset='mvtec', pretrained_model='google/siglip-large-patch16-384', n_ctx=12, features_list=None, dpam_layer=0, epoch=50, learning_rate=0.0001, batch_size=2, image_size=None, print_freq=1, save_freq=1, seed=10, k_shots=4, num_workers=4, visual_learner=True, textual_learner=True, pq_learner=True, vl_reduction=4, pq_mid_dim=128, pq_context=True)
+26-02-03 21:58:20.045 - INFO: DDP=True, world_size=8, local_rank=0, device=cuda:0
+26-02-03 21:58:23.553 - INFO: Image size: 384
+26-02-03 21:58:23.554 - INFO: Features list: [6, 12, 18, 24]
+26-02-03 21:58:23.554 - INFO: DPAM layer: 0
+26-02-03 21:58:23.554 - INFO: Patch size: 16
+26-02-03 21:58:23.554 - INFO: Input dim: 768
+26-02-03 21:59:05.255 - INFO: epoch [1/50], global_loss:3.8467, local_loss:7.5345
+26-02-03 21:59:42.416 - INFO: epoch [2/50], global_loss:3.4115, local_loss:6.2287
+26-02-03 22:00:19.380 - INFO: epoch [3/50], global_loss:3.2630, local_loss:5.6425
+26-02-03 22:00:56.538 - INFO: epoch [4/50], global_loss:3.3304, local_loss:5.1899
+26-02-03 22:01:33.516 - INFO: epoch [5/50], global_loss:3.4647, local_loss:5.1439
+26-02-03 22:02:10.671 - INFO: epoch [6/50], global_loss:3.1923, local_loss:4.9301
+26-02-03 22:02:47.545 - INFO: epoch [7/50], global_loss:3.3041, local_loss:4.8120
+26-02-03 22:03:24.715 - INFO: epoch [8/50], global_loss:2.8649, local_loss:4.4670
+26-02-03 22:04:01.760 - INFO: epoch [9/50], global_loss:3.1226, local_loss:4.5384
+26-02-03 22:04:38.581 - INFO: epoch [10/50], global_loss:3.0734, local_loss:4.2015
+26-02-03 22:05:15.278 - INFO: epoch [11/50], global_loss:2.8948, local_loss:4.0121
+26-02-03 22:05:52.341 - INFO: epoch [12/50], global_loss:3.3457, local_loss:4.2234
+26-02-03 22:06:28.928 - INFO: epoch [13/50], global_loss:3.0424, local_loss:3.9160
+26-02-03 22:07:05.530 - INFO: epoch [14/50], global_loss:2.8523, local_loss:3.9126
+26-02-03 22:07:42.583 - INFO: epoch [15/50], global_loss:2.9297, local_loss:3.8652
+26-02-03 22:08:19.684 - INFO: epoch [16/50], global_loss:2.9084, local_loss:3.7945
+26-02-03 22:08:56.633 - INFO: epoch [17/50], global_loss:2.7833, local_loss:3.7741
+26-02-03 22:09:33.640 - INFO: epoch [18/50], global_loss:2.9187, local_loss:3.6199
+26-02-03 22:10:10.595 - INFO: epoch [19/50], global_loss:2.7595, local_loss:3.6444
+26-02-03 22:10:47.635 - INFO: epoch [20/50], global_loss:2.9890, local_loss:3.5983
+26-02-03 22:11:24.413 - INFO: epoch [21/50], global_loss:2.8186, local_loss:3.6263
+26-02-03 22:12:01.385 - INFO: epoch [22/50], global_loss:2.9180, local_loss:3.5859
+26-02-03 22:12:38.414 - INFO: epoch [23/50], global_loss:2.7291, local_loss:3.5459
+26-02-03 22:13:15.417 - INFO: epoch [24/50], global_loss:2.6978, local_loss:3.5990
+26-02-03 22:13:52.531 - INFO: epoch [25/50], global_loss:2.6882, local_loss:3.4843
+26-02-03 22:14:29.589 - INFO: epoch [26/50], global_loss:2.5570, local_loss:3.4331
+26-02-03 22:15:06.522 - INFO: epoch [27/50], global_loss:2.6184, local_loss:3.4515
+26-02-03 22:15:43.591 - INFO: epoch [28/50], global_loss:3.0041, local_loss:3.3860
+26-02-03 22:16:20.334 - INFO: epoch [29/50], global_loss:2.6797, local_loss:3.4700
+26-02-03 22:16:57.929 - INFO: epoch [30/50], global_loss:2.6178, local_loss:3.4439
+26-02-03 22:17:34.551 - INFO: epoch [31/50], global_loss:2.6370, local_loss:3.4564
+26-02-03 22:18:11.594 - INFO: epoch [32/50], global_loss:2.4950, local_loss:3.3702
+26-02-03 22:18:48.597 - INFO: epoch [33/50], global_loss:2.7954, local_loss:3.4409
+26-02-03 22:19:25.543 - INFO: epoch [34/50], global_loss:2.6057, local_loss:3.4374
+26-02-03 22:20:02.338 - INFO: epoch [35/50], global_loss:2.5969, local_loss:3.4748
+26-02-03 22:20:39.370 - INFO: epoch [36/50], global_loss:2.4961, local_loss:3.3008
+26-02-03 22:21:16.545 - INFO: epoch [37/50], global_loss:2.6361, local_loss:3.5085
+26-02-03 22:21:53.683 - INFO: epoch [38/50], global_loss:2.5625, local_loss:3.3234
+26-02-03 22:22:30.724 - INFO: epoch [39/50], global_loss:2.6166, local_loss:3.4329
+26-02-03 22:23:07.686 - INFO: epoch [40/50], global_loss:2.8951, local_loss:3.4393
+26-02-03 22:23:44.578 - INFO: epoch [41/50], global_loss:2.4309, local_loss:3.4342
+26-02-03 22:24:21.467 - INFO: epoch [42/50], global_loss:2.7103, local_loss:3.3036
+26-02-03 22:24:58.321 - INFO: epoch [43/50], global_loss:2.5088, local_loss:3.3546
+26-02-03 22:25:35.291 - INFO: epoch [44/50], global_loss:2.3588, local_loss:3.3625
+26-02-03 22:26:12.416 - INFO: epoch [45/50], global_loss:2.7466, local_loss:3.4115
+26-02-03 22:26:49.529 - INFO: epoch [46/50], global_loss:2.6319, local_loss:3.4310
+26-02-03 22:27:26.707 - INFO: epoch [47/50], global_loss:2.6201, local_loss:3.3242
+26-02-03 22:28:03.496 - INFO: epoch [48/50], global_loss:2.4820, local_loss:3.1897
+26-02-03 22:28:40.522 - INFO: epoch [49/50], global_loss:2.4254, local_loss:3.3375
+26-02-03 22:29:17.657 - INFO: epoch [50/50], global_loss:2.3269, local_loss:3.2224

@@ -1,0 +1,24 @@
+26-02-04 15:18:19.932 - INFO: Namespace(test_data_path='/home/sixiang/anjieli/visa', save_path='./results/visa_siglip_large_epoch50_shot2/pcb4', pretrained_model='google/siglip-large-patch16-384', checkpoint_path='./sigclip_checkpoints/ddp_mvtec_siglip_large/epoch_50.pth', dataset='visa', features_list=None, dpam_layer=0, batch_size=4, image_size=None, n_ctx=12, seed=10, k_shots=2, num_workers=4, visual_learner=True, textual_learner=True, pq_learner=True, vl_reduction=4, pq_mid_dim=128, pq_context=True, eval_metrics=['I-AUROC', 'I-AP', 'I-F1max'], fusion_type='average_mean', sigma=4, class_name='pcb4')
+26-02-04 15:18:34.796 - INFO: Image size: 384
+26-02-04 15:18:34.796 - INFO: Features list: [6, 12, 18, 24]
+26-02-04 15:18:34.796 - INFO: DPAM layer: 0
+26-02-04 15:18:34.796 - INFO: Patch size: 16
+26-02-04 15:18:34.796 - INFO: Input dim: 768
+26-02-04 15:18:36.184 - INFO: 
+loading model from: ./sigclip_checkpoints/ddp_mvtec_siglip_large/epoch_50.pth
+26-02-04 15:20:21.568 - INFO: 
+|    Name    |  I-AUROC  |  I-AP  |  I-F1max  |
+|:----------:|:---------:|:------:|:---------:|
+|   candle   |   94.7    |  95.3  |   88.2    |
+|  capsules  |   93.9    |  96.9  |   89.9    |
+|   cashew   |   95.8    |  98.0  |   92.6    |
+| chewinggum |   97.5    |  99.0  |   96.4    |
+|   fryum    |   93.9    |  97.3  |   91.1    |
+| macaroni1  |   95.4    |  94.9  |   89.6    |
+| macaroni2  |   86.8    |  87.4  |   82.2    |
+|    pcb1    |   94.1    |  90.1  |   89.1    |
+|    pcb2    |   85.6    |  83.8  |   80.4    |
+|    pcb3    |   76.9    |  81.2  |   70.8    |
+|    pcb4    |   97.4    |  96.9  |   93.1    |
+| pipe_fryum |   99.9    |  99.8  |   99.5    |
+|    Avg     |   92.7    |  93.4  |   88.6    |

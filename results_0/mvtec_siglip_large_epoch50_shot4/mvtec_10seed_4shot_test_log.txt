@@ -1,0 +1,35 @@
+26-02-04 10:02:54.547 - INFO: Namespace(test_data_path='/home/sixiang/anjieli/mvtec', save_path='./results/mvtec_siglip_large_epoch50_shot4', pretrained_model='google/siglip-large-patch16-384', checkpoint_path='./sigclip_checkpoints/mvtec_google_siglip_large_patch16_384_ctx12_vr4_pq128_shot4/epoch_50.pth', dataset='mvtec', features_list=None, dpam_layer=0, batch_size=8, image_size=None, n_ctx=12, seed=10, k_shots=4, num_workers=4, visual_learner=True, textual_learner=True, pq_learner=True, vl_reduction=4, pq_mid_dim=128, pq_context=True, eval_metrics=['I-AUROC', 'I-AP', 'I-F1max', 'P-AUROC', 'P-AP', 'P-F1max', 'P-AUPRO'], fusion_type='average_mean', sigma=4, class_name=None)
+26-02-04 10:03:00.412 - INFO: Image size: 384
+26-02-04 10:03:00.412 - INFO: Features list: [6, 12, 18, 24]
+26-02-04 10:03:00.412 - INFO: DPAM layer: 0
+26-02-04 10:03:00.413 - INFO: Patch size: 16
+26-02-04 10:03:00.413 - INFO: Input dim: 768
+26-02-04 10:03:01.865 - INFO: 
+loading model from: ./sigclip_checkpoints/mvtec_google_siglip_large_patch16_384_ctx12_vr4_pq128_shot4/epoch_50.pth
+26-02-04 10:05:44.377 - INFO: Namespace(test_data_path='/home/sixiang/anjieli/mvtec', save_path='./results/mvtec_siglip_large_epoch50_shot4', pretrained_model='google/siglip-large-patch16-384', checkpoint_path='./sigclip_checkpoints/ddp_mvtec_siglip_large/epoch_50.pth', dataset='mvtec', features_list=None, dpam_layer=0, batch_size=8, image_size=None, n_ctx=12, seed=10, k_shots=4, num_workers=4, visual_learner=True, textual_learner=True, pq_learner=True, vl_reduction=4, pq_mid_dim=128, pq_context=True, eval_metrics=['I-AUROC', 'I-AP', 'I-F1max', 'P-AUROC', 'P-AP', 'P-F1max', 'P-AUPRO'], fusion_type='average_mean', sigma=4, class_name=None)
+26-02-04 10:05:48.267 - INFO: Image size: 384
+26-02-04 10:05:48.267 - INFO: Features list: [6, 12, 18, 24]
+26-02-04 10:05:48.267 - INFO: DPAM layer: 0
+26-02-04 10:05:48.267 - INFO: Patch size: 16
+26-02-04 10:05:48.267 - INFO: Input dim: 768
+26-02-04 10:05:49.678 - INFO: 
+loading model from: ./sigclip_checkpoints/ddp_mvtec_siglip_large/epoch_50.pth
+26-02-04 11:20:50.320 - INFO: 
+|    Name    |  I-AUROC  |  I-AP  |  I-F1max  |  P-AUROC  |  P-AP  |  P-F1max  |  P-AUPRO  |
+|:----------:|:---------:|:------:|:---------:|:---------:|:------:|:---------:|:---------:|
+|   bottle   |   100.0   |  99.8  |   100.0   |   99.2    |  91.0  |   84.1    |   98.1    |
+|   cable    |   99.8    |  99.7  |   98.4    |   95.8    |  70.9  |   68.9    |   91.8    |
+|  capsule   |   99.6    |  99.8  |   98.6    |   94.2    |  55.6  |   55.7    |   93.6    |
+|   carpet   |   100.0   |  99.9  |   100.0   |   99.7    |  87.3  |   79.6    |   99.1    |
+|    grid    |   100.0   |  99.8  |   100.0   |   99.4    |  64.6  |   63.7    |   97.7    |
+|  hazelnut  |   100.0   |  99.7  |   100.0   |   99.7    |  87.1  |   84.8    |   98.4    |
+|  leather   |   100.0   |  99.9  |   100.0   |   99.7    |  86.1  |   79.0    |   99.6    |
+| metal_nut  |   100.0   |  99.9  |   100.0   |   99.3    |  92.4  |   90.9    |   97.9    |
+|    pill    |   99.5    |  99.9  |   98.6    |   98.9    |  85.4  |   80.3    |   98.7    |
+|   screw    |   99.9    |  99.9  |   99.2    |   99.4    |  69.3  |   65.5    |   96.1    |
+|    tile    |   100.0   |  99.8  |   99.4    |   99.1    |  91.8  |   85.8    |   98.0    |
+| toothbrush |   100.0   |  99.5  |   100.0   |   99.5    |  72.9  |   74.3    |   95.5    |
+| transistor |   100.0   |  99.3  |   100.0   |   94.7    |  70.6  |   68.3    |   88.3    |
+|    wood    |   100.0   |  99.8  |   100.0   |   97.7    |  86.3  |   78.3    |   97.8    |
+|   zipper   |   100.0   |  99.9  |   100.0   |   99.3    |  81.1  |   75.0    |   98.1    |
+|    Avg     |   99.9    |  99.8  |   99.6    |   98.4    |  79.5  |   75.6    |   96.6    |
